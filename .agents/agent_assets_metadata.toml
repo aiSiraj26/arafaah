@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "IYdgwmJPYQx3yLDSnZByK"
+uri = "file://attached_assets/hero.png"
+type = "image"
+title = "Hero plain of Arafat"
+
+[[generated]]
+id = "BoESSkRZOKNcHwULXQC8_"
+uri = "file://attached_assets/jabal.png"
+type = "image"
+title = "Jabal al-Rahmah at sunset"
+
+[[generated]]
+id = "y3mLDKM1AjGmUZYiZ34MR"
+uri = "file://attached_assets/aerial.png"
+type = "image"
+title = "Aerial view of gathering"
+
+[[generated]]
+id = "OcO7gRoFdyzwdLVzxQvt_"
+uri = "file://attached_assets/dua.png"
+type = "image"
+title = "Hands raised in prayer"
